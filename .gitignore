@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+.DS_Store
+demo.py
+api_log.py
+test_raw_chunks.js
+*.md
+*.xlsx
